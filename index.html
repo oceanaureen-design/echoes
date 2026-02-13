@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>best of heeseung icons ⋆˚𝜗𝜚˚⋆</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at 30% 30%, #2b0057, transparent 40%),
+                radial-gradient(circle at 70% 70%, #3d007a, transparent 40%),
+                radial-gradient(circle at center, #140021, #05000a 80%);
+    color: #e8d9ff;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(20, 0, 40, 0.9);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+nav button {
+    background: linear-gradient(45deg, #7b2cff, #a855f7);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* PAGE SYSTEM */
+.page {
+    display: none;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.active {
+    display: block;
+}
+
+.card {
+    background: rgba(60,0,100,0.6);
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #a855f7;
+}
+
+img {
+    max-width: 400px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 25px rgba(200,150,255,0.7);
+}
+
+.back-btn {
+    margin-top: 30px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #7b2cff;
+    color: white;
+    cursor: pointer;
+}
+</style>
+
+<script>
+function showPage(pageId) {
+    let pages = document.querySelectorAll(".page");
+    pages.forEach(page => page.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</head>
+<body>
+
+<nav>
+    <h2>best of heeseung icons ⋆˚𝜗𝜚˚⋆</h2>
+    <button onclick="showPage('home')">home</button>
+</nav>
+
+<audio controls loop style="margin:15px;">
+    <source src="Echoes.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HOME -->
+<div id="home" class="page active">
+    <h1>dashboard</h1>
+    <p>click an era below. yes i made this at night.</p>
+
+    <div class="card" onclick="showPage('hee1')">purple hair era</div>
+    <div class="card" onclick="showPage('hee2')">soft neighbor vibes</div>
+    <div class="card" onclick="showPage('hee3')">pink hair moment</div>
+    <div class="card" onclick="showPage('hee4')">campus crush energy</div>
+    <div class="card" onclick="showPage('hee5')">playful iconic era</div>
+</div>
+
+<!-- ERA PAGES -->
+
+<div id="hee1" class="page">
+    <h1>purple hair era</h1>
+    <img src="hee1.jpg">
+    <p>
+        this one actually feels unreal.
+        the purple hair just fits the whole cosmic vibe so well.
+        it’s not loud, it’s just effortlessly iconic.
+        i opened this “just to check” and then forgot what i was doing.
+    </p>
+    <button class="back-btn" onclick="showPage('home')">back to dashboard</button>
+</div>
+
+<div id="hee2" class="page">
+    <h1>soft neighbor vibes</h1>
+    <img src="hee2.jpg">
+    <p>
+        this photo feels more chill but somehow still dangerous.
+        it’s giving low effort but high impact.
+        like he’s just existing and that’s already enough.
+        i genuinely don’t know how that works.
+    </p>
+    <button class="back-btn" onclick="showPage('home')">back to dashboard</button>
+</div>
+
+<div id="hee3" class="page">
+    <h1>pink hair moment</h1>
+    <img src="hee3.jpg">
+    <p>
+        pink hair is just unfair.
+        it’s cute but also kinda powerful at the same time.
+        this is the type of picture you stare at while echoes plays in the background
+        and suddenly everything feels cinematic for no reason.
+    </p>
+    <button class="back-btn" onclick="showPage('home')">back to dashboard</button>
+</div>
+
+<div id="hee4" class="page">
+    <h1>campus crush energy</h1>
+    <img src="hee4.jpg">
+    <p>
+        this one feels the most real life.
+        like if he walked past you at school you’d pretend not to look twice.
+        simple outfit, simple vibe, but somehow unforgettable.
+        it’s subtle but it works way too well.
+    </p>
+    <button class="back-btn" onclick="showPage('home')">back to dashboard</button>
+</div>
+
+<div id="hee5" class="page">
+    <h1>playful iconic era</h1>
+    <img src="hee5.jpg">
+    <p>
+        this one just makes me smile.
+        playful, light, not trying too hard.
+        it’s the kind of picture that feels warm.
+        definitely one of my favorites and yes i will defend it.
+    </p>
+    <button class="back-btn" onclick="showPage('home')">back to dashboard</button>
+</div>
+
+</body>
+</html>
